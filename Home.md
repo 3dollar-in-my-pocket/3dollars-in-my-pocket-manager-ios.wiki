@@ -9,4 +9,4 @@
 ### [1. Project Architecture](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Project-Architecture)
 ### [2. Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Branch-strategy)
 ### [3. Installation](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Installation)
-### [4. Signing]
+### [4. Signing](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Signing)
