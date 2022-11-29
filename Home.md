@@ -6,6 +6,6 @@
 기존 가슴속 3천원에서의 고질적인 문제인 위치 정확성 문제를 해결하기 위해 개발한 서비스 입니다.
 
 # Wiki 바로가기
-### [Project Architecture](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Project-Architecture)
-### [Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Branch-strategy)
-### Installation
+### [1. Project Architecture](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Project-Architecture)
+### [2. Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Branch-strategy)
+### 3. Installation
