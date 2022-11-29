@@ -8,4 +8,5 @@
 # Wiki 바로가기
 ### [1. Project Architecture](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Project-Architecture)
 ### [2. Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Branch-strategy)
-### 3. Installation
+### [3. Installation](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Installation)
+### [4. Signing]
