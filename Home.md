@@ -7,5 +7,5 @@
 
 # Wiki 바로가기
 ### [Project Architecture](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Project-Architecture)
-### Branch strategy
+### [Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Branch-strategy)
 ### Installation
