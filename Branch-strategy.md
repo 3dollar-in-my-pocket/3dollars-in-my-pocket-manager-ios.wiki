@@ -1,7 +1,7 @@
 # 협업 브랜치 전략
 Branch 관리는 [git flow](https://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html)방식을 사용합니다.
 
-- 본 브랜치는 `main` 이며 모든 병합은 MR을 통해서만 진행합니다.
+- 본 브랜치는 `main` 이며 모든 병합은 PR을 통해서만 진행합니다.
 - `main` 브랜치는 앱스토어 배포가 진행된 경우에만 병합하고 해당 버전에 일치하는 태그를 생성하여 저장소에 push합니다.
 
 
@@ -12,7 +12,7 @@ Branch 관리는 [git flow](https://danielkummer.github.io/git-flow-cheatsheet/i
 ## 2. 피처에서 작업을 하는 경우
 - `feature/{feature 이름}` 브랜치에서 자기 자신에게 할당된 이슈 코드로 브랜치를 생성합니다.
 ![image](https://user-images.githubusercontent.com/7058293/204422181-b02e5988-8819-4d52-a50f-52da0f356103.png)
-- 티켓 작업이 완료되면 `feature/{feature 이름}` 타겟 브랜치로 MR을 생성합니다. PR이 승인되면 `feature/{feature 이름}` 로 머지됩니다.
+- 티켓 작업이 완료되면 `feature/{feature 이름}` 타겟 브랜치로 PR을 생성합니다. PR이 승인되면 `feature/{feature 이름}` 로 머지됩니다.
 ![image](https://user-images.githubusercontent.com/7058293/204425812-88586179-38e8-4303-8335-9feb5c2465de.png)
 - 하나의 피처에서 2명 이상의 개발자가 작업을 진행해도 피처 브랜치를 베이스로 각자 티켓별 브랜치를 생성하므로 머지 시, 충돌 발생 확률이 적습니다.
 
@@ -24,7 +24,7 @@ Branch 관리는 [git flow](https://danielkummer.github.io/git-flow-cheatsheet/i
 ## 4. QA배포 시작 및 QA 이슈 수정하는 경우
 - QA 배포를 시작하는 경우 develop브랜치에서 **release/{버전 이름}** 브랜치를 생성한 후, 원격 저장소에 push합니다.
 - QA 이슈가 발생하면 해당 이슈들은 깃허브 이슈로 만들어집니다. 그럼 **release/{버전 이름}** 브랜치에서 이슈 코드로 브랜치를 생성하여 작업합니다.
-- 이슈별로 QA 이슈 수정이 완료되면 **release/{버전 이름}** 브랜치로 MR을 생성합니다. 즉, QA 이슈들은 **release/{버전 이름}** 브랜치에서 수정됩니다.
+- 이슈별로 QA 이슈 수정이 완료되면 **release/{버전 이름}** 브랜치로 PR을 생성합니다. 즉, QA 이슈들은 **release/{버전 이름}** 브랜치에서 수정됩니다.
 - QA 이슈가 모두 수정되면 **release/{버전 이름}** 브랜치에서 다시 빌드하여 배포합니다.
 - QA가 n차까지 이어진다면 위 과정을 반복합니다.
 - 모든 QA가 끝나면 **release/{버전 이름}**브랜치에서 앱 심사를 요청합니다.
