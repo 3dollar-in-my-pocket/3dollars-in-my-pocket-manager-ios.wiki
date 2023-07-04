@@ -1,10 +1,9 @@
 # Distribution
-가슴속 3천원 iOS 프로젝트에서는 XcodeCloud를 사용하여 TestFlight 배포를 사용하고 있습니다.
+가슴속 3천원 iOS 프로젝트는 두가지 배포 플랫폼을 사용하고 있습니다.
+- 개발버전 테스트 배포 👉 Firebase App Distribution
+- 프로덕션버전 배포 👉 Appstore Connect
 
-## 사용전 주의사항
-- App Store Connect에 권한이 없다면 프로젝트 오너에게 요청해주세요. Xcode
-
-## 1. 개발버전 배포
+## 1. Firebase App Distribution(개발버전 배포)
 ### 1-1. AdHoc Archive
 - 개발서버에 붙은 버전으로 배포를 해야하기 때문에 아카이브 환경설정을 Debug로 변경해줍니다.
   - Project에서 Edit Scheme 선택  
